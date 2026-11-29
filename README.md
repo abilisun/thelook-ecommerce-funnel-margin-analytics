@@ -19,7 +19,7 @@ End-to-end commercial diagnostic of **TheLook eCommerce (2019–2024)** evaluati
 - **Long-Term (3–6 Months):** Launch post-delivery CRM journeys to lift repeat buyer share from 30.9% to 38.0%.
 
 ## Repository Contents
-- `notebooks/` — Python preprocessing and exploratory data analysis (`EDA`)
-- `data/` — Cleaned analytical datasets (`thelook_fact_clean.csv`, `thelook_funnel_clean.csv`)
+- `python/` — Python preprocessing and exploratory data analysis (`TheLook eCommerce EDA and Cleaning.ipynb`)
+- `data/` — Cleaned analytical datasets (`dataset.txt`)
 - `dashboards/` — Dashboard export (`Dashboard 1.pdf`) and Tableau Public view
-- `presentations/` — Executive presentation deck (`TheLook eCommerce Funnel, Margin & Fulfillment Analytics (2026)`)
+- `presentations/` — Executive presentation deck (`TheLook eCommerce Funnel, Margin & Fulfillment Analytics (2026)(2)`)
